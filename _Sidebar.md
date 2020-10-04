@@ -1,4 +1,4 @@
-1. 首页
+1. [首页](https://github.com/WxFacePay/wxfacepay-merchant-app-demo/wiki)
 2. 刷脸支付SDK
 3. 运行小程序  
 3.1 以青蛙模式运行  
