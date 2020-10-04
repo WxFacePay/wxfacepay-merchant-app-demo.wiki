@@ -2,5 +2,5 @@
 
 
 ### 参考链接
-1. [刷脸支付SDK产品能力](https://pay.weixin.qq.com/wiki/doc/wxfacepay/product/#sdk%E4%BA%A7%E5%93%81%E8%83%BD%E5%8A%9B)
-2. [SDK模式的开发指引](https://pay.weixin.qq.com/wiki/doc/wxfacepay/develop/#sdk%E6%A8%A1%E5%BC%8F)
+1. [微信支付开放平台-刷脸支付SDK产品能力](https://pay.weixin.qq.com/wiki/doc/wxfacepay/product/#sdk%E4%BA%A7%E5%93%81%E8%83%BD%E5%8A%9B)
+2. [微信支付开放平台-SDK模式的开发指引](https://pay.weixin.qq.com/wiki/doc/wxfacepay/develop/#sdk%E6%A8%A1%E5%BC%8F)
